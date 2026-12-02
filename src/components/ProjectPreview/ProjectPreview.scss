@@ -20,6 +20,14 @@
     cursor: pointer;
     object-fit: contain;
 
+    video {
+      display: block;
+      width: 100%;
+      max-height: inherit;
+      border-radius: inherit;
+      object-fit: contain;
+    }
+
     @include tab-layout {
       max-width: 65rem;
     }

@@ -80,6 +80,8 @@ export const projects: Project[] = [
     gitHubUrl: "https://github.com/EshelEyni/Roza",
     liveInstanceUrl: "https://roza.esheleyni.com/",
     imageUrl: "/projects/roza.webp",
+    videoUrl:
+      "https://res.cloudinary.com/dng9sfzqt/video/upload/v1796226681/Roza_Reading_Room_kpbqnb.mp4",
     technologies: [
       "React",
       "TypeScript",

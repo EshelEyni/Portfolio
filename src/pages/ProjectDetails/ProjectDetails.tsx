@@ -52,12 +52,26 @@ export const ProjectDetails: FC = () => {
         </div>
       </InViewSection>
 
-      <InViewSection>
-        <img
-          className="project-details__image"
-          src={project.imageUrl}
-          alt={`${project.name} interface`}
-        />
+      <InViewSection
+        className={project.videoUrl ? "project-details__video-section" : undefined}
+      >
+        {project.videoUrl ? (
+          <video
+            className="project-details__video"
+            src={project.videoUrl}
+            poster={project.imageUrl}
+            aria-label={`${project.name} video demo`}
+            controls
+            playsInline
+            preload="auto"
+          />
+        ) : (
+          <img
+            className="project-details__image"
+            src={project.imageUrl}
+            alt={`${project.name} interface`}
+          />
+        )}
       </InViewSection>
 
       <div className="project-details__features">

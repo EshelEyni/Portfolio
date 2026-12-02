@@ -25,12 +25,21 @@
     align-self: center;
   }
 
-  &__image {
+  &__image,
+  &__video {
     width: 80%;
     margin: 0 10%;
     object-fit: contain;
     border-radius: 5px;
     box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+  }
+
+  &__video-section {
+    width: 100%;
+  }
+
+  &__video {
+    aspect-ratio: auto 2000 / 962;
   }
 
   &__features,

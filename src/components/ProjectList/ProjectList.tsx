@@ -6,14 +6,15 @@ import "./ProjectList.scss";
 
 type ProjectListProps = {
   projects: Project[];
+  showVideos?: boolean;
 };
 
-export const ProjectList: FC<ProjectListProps> = ({ projects }) => {
+export const ProjectList: FC<ProjectListProps> = ({ projects, showVideos }) => {
   return (
     <ul className="projects-list">
       {projects.map((project, i) => (
         <InViewSection key={project.name}>
-          <ProjectPreview project={project} idx={i} />
+          <ProjectPreview project={project} idx={i} showVideo={showVideos} />
         </InViewSection>
       ))}
     </ul>

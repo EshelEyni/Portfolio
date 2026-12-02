@@ -8,6 +8,7 @@ export type Project = {
   gitHubUrl: string;
   liveInstanceUrl: string;
   imageUrl: string;
+  videoUrl?: string;
   technologies: string[];
 };
 

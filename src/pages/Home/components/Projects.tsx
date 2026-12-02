@@ -12,7 +12,7 @@ export const Projects: FC = () => {
         description="Selected full-stack projects spanning real-time systems, AI integrations, creative tools, and interactive experiences."
       />
 
-      <ProjectList projects={projects} />
+      <ProjectList projects={projects} showVideos />
     </section>
   );
 };

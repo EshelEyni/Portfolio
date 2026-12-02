@@ -18,4 +18,13 @@
   .section {
     width: 100%;
   }
+
+  .project-preview__image {
+    transition: transform 180ms ease;
+
+    &:hover {
+      animation: none;
+      transform: scale(1.03);
+    }
+  }
 }
