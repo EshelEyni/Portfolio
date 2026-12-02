@@ -62,8 +62,16 @@ export const ProjectDetails: FC = () => {
             poster={project.imageUrl}
             aria-label={`${project.name} video demo`}
             controls
+            autoPlay
+            muted
             playsInline
             preload="auto"
+            onClick={(event) => {
+              event.preventDefault();
+              const video = event.currentTarget;
+              if (video.paused) void video.play().catch(() => {});
+              else video.pause();
+            }}
           />
         ) : (
           <img

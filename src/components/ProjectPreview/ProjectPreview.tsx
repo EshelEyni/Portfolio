@@ -41,14 +41,8 @@ export const ProjectPreview: FC<ProjectPreviewProps> = ({ project, idx, showVide
           ref={previewRef}
           className="project-preview__image"
           type="button"
-          aria-label={`Play or pause the ${project.name} demo`}
-          onClick={() => {
-            const video = videoRef.current;
-            if (!video) return;
-
-            if (video.paused) void video.play().catch(() => {});
-            else video.pause();
-          }}
+          aria-label={`View ${project.name} project`}
+          onClick={onNavigate}
         >
           <video
             ref={videoRef}
